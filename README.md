@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35172494/README.md)
 # GenAI · Agentic AI · AI Agents — course repo
 
 Instructor: **Ajit Byru** · `ajitbyru@gmail.com` · github.com/byruajit
